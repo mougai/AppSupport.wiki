@@ -1,1 +1,3 @@
 The object of pai gow poker is for a player to create two poker hands out of the seven-card hand he/she is dealt (a five-card hand and a two-card poker hand) that beats both the dealer's corresponding hands. The five-card hand's rank must exceed that of the two-card hand, and it is for this reason that the two-card hand is often called the hand "in front" or "on top" or "hair", or the "small" or "minor" or "low" hand. The five-card hand is called the hand "behind", or the "bottom" or "high" or "big" (as they are placed that way in front of the player, when the player is done setting them).
+
+For bug report:   jack.w@cosms.net
