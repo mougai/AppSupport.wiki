@@ -1,8 +1,8 @@
-Interesting football game, hope you like it.
+面白いフットボールの試合、あなたがそれを好きで願って
 
-You can hit the other player to touch the ball.
+あなたは他のプレーヤーを打ってボールに触れることができます。
 
-For bug report:jack.w@cosms.net
+email:jack.w@cosms.net
 
 ![](https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/da/4c/86/da4c866b-4e48-fcf1-5db6-ca092516f258/pr_source.png/0x0ss.jpg)
 
