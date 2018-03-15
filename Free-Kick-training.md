@@ -1,6 +1,7 @@
-これは、サッカーのキックトレーニングのための完全に無料のゲームです。
-慎重に撮影の高さと方向を設定します。
-これは簡単なものから非常に難しいものへと変わります。楽しむことを願っています。
+This is a totally free game that really entertaining.
+Carefully set the angle and power of shooting.
+You will find it more and more difficult when you get into it.
+Hope you enjoy it!
 
 support email:jack.w2@combos.com
 
