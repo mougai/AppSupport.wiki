@@ -1,1 +1,1 @@
-fffdwfewfe#myapp#http://www.163.com#myapp#ffewafewfacc
+fffdwfewfe#myapp#[http://www.163.com]#myapp#ffewafewfacc
