@@ -1,1 +1,1 @@
-All information is returen by #myapp#[http://www.baidu.com]#myapp# 
+All information is returen by #myapp# #myapp# #myapp# 
