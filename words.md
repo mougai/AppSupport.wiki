@@ -1,1 +1,1 @@
-All information is returen by #myapp#[http://www.weather.com] #myapp# 
+All information is returen by #myapp#[http://www.weather.com]#myapp# 
