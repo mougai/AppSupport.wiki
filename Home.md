@@ -1,1 +1,1 @@
-Welcome to the AppSupport wiki!
+#myapp#[p#[http://www.baidu.com]#my]#myapp#
