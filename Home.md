@@ -1,1 +1,1 @@
-#myapp#[p#[http://www.baidu.com]#my]#myapp#
+#myapp#[http://www.baidu.com]#myapp#
